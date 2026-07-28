@@ -21,3 +21,6 @@ spring:
         hbm2ddl:
           auto: none
 
+currency:
+  cbr:
+    url: "https://www.cbr.ru/scripts/XML_daily.asp"
